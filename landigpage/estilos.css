@@ -1,0 +1,146 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    padding-top: 60px;
+    background: #FAFAFA;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+}
+
+/* Navbar */
+.navbar-custom {
+    background: linear-gradient(90deg, #FFFFFF 0%, #F8F9FF 100%);
+    backdrop-filter: blur(10px);
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #5673c8 0%, #cd4ec9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.nav-link {
+    color: #333;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #5e5e5e ;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #cd4ec9 0%, #5673c8 100%);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.hero-section {
+    min-height: 70vh;
+    background: linear-gradient(135deg, #cd4ec9 0%, #5673c8 100%);
+    color: white;
+}
+
+/* Tarjetas de Derechos */
+.card-derecho {
+    margin-top: 30px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card-derecho:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    margin-top: -30px;
+}
+
+/* Sección de Juegos */
+.bg-gradient {
+    background: linear-gradient(135deg, #4ECDC4 0%, #44A08D 100%);
+}
+
+.card-game {
+    background: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.card-game:hover {
+    transform: translateY(-5px);
+}
+
+/* Botones */
+.btn-primary {
+    background: linear-gradient(135deg, #e1d9d9 0%, #d2db57 100%);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255,107,107,0.3);
+    background: linear-gradient(135deg, #eae6e6 0%, #c7c3c2 100%);
+}
+
+/* Animación suave */
+.fade-in {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.rounded-4 { border-radius: 1.5rem; }
+
+/* Animación de Flotación */
+.floating {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .display-1 { font-size: 3rem; }
+    .card-derecho { margin-top: 20px; }
+}

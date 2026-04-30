@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Día del Niño Landing</title>
+    
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Nav -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm navbar-custom">
+        <div class="container">
+            <a class="navbar-brand fw-bold gradient-text" href="#">
+                <i class="fas fa-heart"></i> Día del Niño
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#derechos">Derechos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#interactivo">¡Jugar!</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bienvenida -->
+    <header id="inicio" class="hero-section text-center d-flex align-items-center justify-content-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-3">¡Celebremos la Infancia!</h1>
+            <p class="lead mb-4">Un espacio para conocer nuestros derechos y divertirnos.</p>
+            <button class="btn btn-primary btn-lg rounded-pill" onclick="scrollToSection('derechos')">Ver Derechos</button>
+        </div>
+    </header>
+
+    <!-- Derechos -->
+    <section id="derechos" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center mb-5"><i class="fas fa-star text-warning"></i> Nuestros Derechos</h2>
+            <div class="row g-4">
+                <!-- Derecho 1 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card card-derecho h-100 text-center border-0 shadow-sm">
+                        <div class="card-icon bg-primary text-white mx-auto mt-n3">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5>Amor y Familia</h5>
+                            <p>Derecho a vivir en un entorno seguro y lleno de cariño.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Derecho 2 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card card-derecho h-100 text-center border-0 shadow-sm">
+                        <div class="card-icon bg-success text-white mx-auto mt-n3">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5>Educación</h5>
+                            <p>Derecho a aprender y descubrir cosas increíbles cada día.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Derecho 3 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card card-derecho h-100 text-center border-0 shadow-sm">
+                        <div class="card-icon bg-warning text-dark mx-auto mt-n3">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5>Juego</h5>
+                            <p>Derecho a divertirnos y usar nuestra imaginación.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Derecho 4 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card card-derecho h-100 text-center border-0 shadow-sm">
+                        <div class="card-icon bg-danger text-white mx-auto mt-n3">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5>Alimentación</h5>
+                            <p>Derecho a una buena nutrición para crecer sano.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Derecho 5 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card card-derecho h-100 text-center border-0 shadow-sm">
+                        <div class="card-icon bg-info text-white mx-auto mt-n3">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5>Protección</h5>
+                            <p>Derecho a estar protegidos de todo daño.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Derecho 6 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="card card-derecho h-100 text-center border-0 shadow-sm">
+                        <div class="card-icon bg-secondary text-white mx-auto mt-n3">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5>Voz y Opinión</h5>
+                            <p>Derecho a expresar nuestras ideas y ser escuchados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por Qué es Importante -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5"><i class="fas fa-lightbulb"></i> ¿Por Qué Celebramos el Día del Niño?</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h4 class="mb-3">Los niños son el futuro 🌟</h4>
+                    <p class="mb-3">Cada niño tiene un potencial único y especial. Son curiosos, creativos y llenos de sueños.</p>
+                    <p class="mb-3">El Día del Niño nos recuerda que debemos proteger y apoyar a nuestros niños en su crecimiento.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-success"></i> Promover sus derechos</li>
+                        <li class="mb-2"><i class="fas fa-check text-success"></i> Celebrar su alegría</li>
+                        <li class="mb-2"><i class="fas fa-check text-success"></i> Impulsar su educación</li>
+                    </ul>
+                </div>
+                <div class="col-md-6 text-center">
+                    <div class="display-1 mb-3 floating">🎈</div>
+                    <p class="text-muted">En México, celebramos a los niños cada 30 de abril</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Juego Interactivo -->
+    <section id="interactivo" class="py-5 bg-gradient">
+        <div class="container">
+            <h2 class="text-center mb-5 text-black"><i class="fas fa-gamepad"></i> ¡Participa!</h2>
+            <div class="row g-4">
+                <!-- Contador -->
+                <div class="col-md-6">
+                    <div class="card-game p-5 rounded-4 text-center h-100">
+                        <h4 class="mb-4">Contador de Sonrisas</h4>
+                        <h2 id="counterValue" class="display-1 text-primary my-4">0</h2>
+                        <p class="text-muted mb-4">Cada clic suma alegría al mundo</p>
+                        <button class="btn btn-primary btn-lg w-100 mb-2" onclick="sumar()">¡Regalar Sonrisa! 😊</button>
+                        <button class="btn btn-outline-secondary btn-sm w-100" onclick="reiniciar()">Reiniciar</button>
+                    </div>
+                </div>
+                <!-- Quiz  -->
+                <div class="col-md-6">
+                    <div class="card-game p-5 rounded-4 h-100">
+                        <h4 class="mb-4">¿Cuánto sabes?</h4>
+                        <p class="mb-3"><strong>¿Cuál es el derecho más importante para un niño?</strong></p>
+                        <div class="btn-group-vertical w-100">
+                            <button class="btn btn-outline-dark mb-2 text-start" onclick="verificarRespuesta(1)">A) El amor y la familia</button>
+                            <button class="btn btn-outline-dark mb-2 text-start" onclick="verificarRespuesta(0)">B) Solo jugar videojuegos</button>
+                            <button class="btn btn-outline-dark text-start" onclick="verificarRespuesta(0)">C) Tener ropa de marca</button>
+                        </div>
+                        <div id="respuesta" class="mt-4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center border-top">
+        <p>&copy; 2026 - Práctica Escolar | Hecha con ❤️</p>
+    </footer>
+
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="java.js"></script>
+</body>
+</html>
